@@ -1,0 +1,14 @@
+[project]
+name = "simple-prompt-optimizer"
+version = "0.1.0"
+description = "A lightweight, robust MCP server for prompt optimization using OpenRouter."
+requires-python = ">=3.10"
+dependencies = [
+    "mcp[cli]>=1.0.0",
+    "openai>=1.0.0",
+    "python-dotenv>=1.0.0",
+    "uvicorn>=0.20.0"
+]
+
+[tool.uv]
+dev-dependencies = []
